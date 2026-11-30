@@ -4,7 +4,7 @@ plugins {
 
 ext {
   encoding = 'UTF-8'
-  selenideVersion = '7.19.2'
+  selenideVersion = '7.19.3'
   liquibaseVersion = '5.0.4'
   postgreVersion = '42.7.15'
   junitVersion = '6.1.3'
