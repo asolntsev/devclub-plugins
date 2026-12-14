@@ -5,7 +5,7 @@ plugins {
 ext {
   encoding = 'UTF-8'
   selenideVersion = '7.19.3'
-  liquibaseVersion = '5.0.4'
+  liquibaseVersion = '5.0.5'
   postgreVersion = '42.7.15'
   junitVersion = '6.1.3'
   mockitoVersion = '5.25.0'
